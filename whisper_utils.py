@@ -15,7 +15,7 @@ from transformers import pipeline
 
 from siglip_utils import DEVICE
 
-WHISPER_MODEL = "openai/whisper-small"  # multilingue, ~1 Go ; whisper-base : plus rapide, moins précis
+WHISPER_MODEL = "openai/whisper-base"  # multilingue, ~1 Go ; whisper-base : plus rapide, moins précis
 SAMPLE_RATE = 16000  # Whisper attend un son mono à 16 kHz
 DUREE_MIN = 0.5      # en secondes : en dessous, on refuse le son
 
